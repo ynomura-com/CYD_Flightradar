@@ -11,3 +11,7 @@ CYD（Cheap Yellow Display）は、ESP32マイクロコントローラーとタ�
 ## 補足事項
 * src/config.h に Wi-Fi の SSID とパスワードを入れる
 * 中心座標は盛岡駅付近にしてあるので、必要なら変更
+
+## ライセンス
+
+[MIT License](./LICENSE) のもとで公開しています。
